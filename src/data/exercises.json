@@ -2003,6 +2003,36 @@
     }
   },
   {
+    "id": "ply_depth_jump",
+    "name": "Depth jump (drop to rebound)",
+    "category": "plyometric",
+    "chain": "closed",
+    "equipment": [
+      "plyo box",
+      "turf"
+    ],
+    "impactTier": "high",
+    "description": "Step off a low box, absorb the landing, and INSTANTLY rebound straight back up — the reactive-strength rung the drop-to-stick builds toward. It trains the exact absorb-and-reverse moment that ached in the heavy squat (the bottom turnaround), but as a fast elastic spring instead of a slow grind: short ground contact, store the force and return it. Earn it off the stick first.",
+    "setup": [
+      "Own the depth drop TO A STICK before adding the rebound",
+      "Stand on a LOW box; step off (don't jump off)",
+      "Land on both feet and immediately explode back up — minimal time on the ground",
+      "Reset fully between reps; raise box height only as contacts stay short and silent"
+    ],
+    "cues": [
+      "Ground is hot — land and leave fast, don't sink and grind",
+      "Short, quiet contact; knees stacked over the feet (watch the cold first rep)",
+      "Rebound UP with intent — absorb and RETURN, not absorb and hold",
+      "Any sink, collapse, or knee drift = box too high, drop it"
+    ],
+    "measurement": "sets_reps_weight",
+    "defaultPrescription": {
+      "sets": 3,
+      "reps": 5,
+      "restSec": 90
+    }
+  },
+  {
     "phasePrescriptions": null,
     "svg": "<svg viewBox=\"0 0 150 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <g transform=\"translate(75 75) scale(1.061) translate(-70 -81.5)\">\n    <line x1=\"16\" y1=\"132\" x2=\"134\" y2=\"132\" stroke-dasharray=\"2 5\" opacity=\"0.55\" data-ref=\"1\"/>\n    <path d=\"M22 130 Q70 80 118 128\" stroke-width=\"1.5\"/>\n    <line x1=\"106\" y1=\"110\" x2=\"118\" y2=\"128\" stroke-width=\"1.5\"/>\n    <line x1=\"118\" y1=\"128\" x2=\"112.7\" y2=\"125.2\" stroke-width=\"1.5\"/>\n    <line x1=\"118\" y1=\"128\" x2=\"117.5\" y2=\"122\" stroke-width=\"1.5\"/>\n    <circle cx=\"66\" cy=\"42\" r=\"9\" fill=\"currentColor\"/>\n    <path d=\"M66 51 L80 70\"/>\n    <path d=\"M66 55 L50 50\"/>\n    <path d=\"M66 55 L84 50\"/>\n    <path d=\"M80 70 L90 88 L90 126\"/>\n    <path d=\"M80 70 L78 90 L78 126\"/>\n  </g>\n</svg>",
     "id": "ply_broad_jump",

@@ -209,16 +209,20 @@ function workingDayBlocks(
         // The gate skill, now owned — kept sharp with a cold-first-rep focus (a real
         // cut gives no warm-up rep). Directional pogos benched: he's past them.
         reactive('reactive', 'Reactive — single-leg stick (fresh)', ['ply_sl_stick_multi']),
-        // Flat-ground impact ramp — FIRST rungs only: lateral bound-to-stick (the
-        // court skill right after the stick-and-hold) → bound. Box/depth/broad jumps
-        // stay benched as the next amplitude rung, added once these land clean.
+        // Flat-ground impact ramp — the VERTICAL absorb → rebound ladder (his
+        // prioritized lane 2026-11-29): train the knee to CATCH quick force and
+        // RETURN it — the squat's bottom turnaround as a fast elastic spring, not a
+        // slow grind. Drop-to-stick owns the catch (short dwell at depth = far gentler
+        // on the spot that ached than a grinding squat); depth jump adds the rebound.
+        // Lateral-bound → bound (horizontal COD) benched one rung away — restored once
+        // the depth jump lands clean. Height is the intensity dial: start LOW.
         {
           id: 'reactive_high',
-          title: 'Impact ramp — lateral bound → bound (earn-it)',
+          title: 'Impact ramp — depth drop → depth jump (earn-it)',
           section: 'reactive',
           minPhase: 3,
           impactTier: 'high',
-          exerciseIds: ['ply_lateral_bound', 'ply_bound'],
+          exerciseIds: ['ply_depth_drop', 'ply_depth_jump'],
         },
         CHAIN_ANCHOR,
         isoBlock(['iso_spanish_squat']),

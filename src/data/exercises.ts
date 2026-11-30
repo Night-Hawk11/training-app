@@ -41,6 +41,8 @@ const DEMO_VIDEOS: Record<string, string> = {
   ply_sl_fall_catch_stick: 'https://www.youtube.com/results?search_query=single+leg+fall+and+catch+stick+landing+drill', // fall-and-catch to SL stick (floor, forward)
   ply_incline_hops_double: 'https://www.youtube.com/results?search_query=incline+hill+pogo+hops+plyometric', // uphill double-leg hops
   ply_incline_bound_sl: 'https://www.youtube.com/results?search_query=uphill+single+leg+bounding+hill+sprint+drill', // uphill single-leg bounds
+  // 2026-11-29 — vertical absorb→rebound lane. Public search placeholder; swap for a saved ref.
+  ply_depth_jump: 'https://www.youtube.com/results?search_query=depth+jump+reactive+short+ground+contact+rebound', // drop off low box, absorb, instant rebound
 };
 
 // The JSON's inferred type widens unions (category/measurement) to `string`;

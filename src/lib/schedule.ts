@@ -74,7 +74,7 @@ export const SESSION_META: Record<SessionType, SessionMeta> = {
     type: 'saturday_long_run',
     title: 'Lower — Reactive & Impact',
     kind: 'gym',
-    blurb: 'Fresh-leg: incline bounding (outdoor, the reduced-force impact entry), all-direction single-leg stick, then the flat impact ramp (lateral bound → bound) — all earn-it at P3. Posterior chain + iso hold. Pair with longer easy cardio.',
+    blurb: 'Fresh-leg: incline bounding (outdoor, the reduced-force impact entry), all-direction single-leg stick, then the vertical absorb→rebound ramp (depth drop → depth jump) — all earn-it at P3. Posterior chain + iso hold. Pair with longer easy cardio.',
   },
   // Sun — Regeneration: lean prime + easy instability, no impact + restorative mobility.
   sunday_rest_walk: {
