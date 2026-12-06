@@ -114,28 +114,29 @@
   },
   {
     "id": "mob_deep_squat_sit",
-    "name": "Deep squat sit",
+    "name": "Deep squat pry & rock",
     "category": "mobility",
     "chain": "closed",
     "equipment": [
       "floor"
     ],
-    "description": "Sitting in the bottom of a deep squat and actively organizing it — ankles, hips, and pelvis learning to own end-range under body weight.",
+    "description": "A moving deep-squat drill — drop in, pry the knees, rock and rotate through the bottom, drive up a few inches and sink back down. Ankles, hips, and pelvis earning end-range actively under body weight, not a static hang.",
     "setup": [
       "Squat down as far as is comfortable, heels down, holding something in front if needed",
-      "Let the hips sink between the feet",
-      "Gently press the knees out with the elbows and lift the chest",
-      "Shift side to side and rock the ankles to explore the position"
+      "Pry the knees out with the elbows and lift the chest, then rock the hips forward and back over the feet",
+      "Shift weight side to side, loading one ankle/hip then the other",
+      "Drive up a few inches and sink back to the bottom — keep moving the whole time"
     ],
     "cues": [
+      "Keep it MOVING — rock, shift, and pry through the range; never settle into a passive hang",
       "Heels stay down; widen the stance if they lift",
-      "Actively press knees out — don't just hang passively",
-      "Breathe into the position and relax the hips lower"
+      "Actively press knees out and hunt for a little more range each rep",
+      "Breathe and let each rock sink the hips slightly lower"
     ],
-    "measurement": "time",
+    "measurement": "sets_reps_weight",
     "defaultPrescription": {
       "sets": 2,
-      "durationSec": 30
+      "reps": 8
     },
     "svg": "<svg viewBox=\"0 0 150 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <g transform=\"translate(75 75) scale(1.094) translate(-72 -87.5)\">\n    <line x1=\"16\" y1=\"132\" x2=\"134\" y2=\"132\" stroke-dasharray=\"2 5\" opacity=\"0.55\" data-ref=\"1\"/>\n    <circle cx=\"70\" cy=\"52\" r=\"9\" fill=\"currentColor\"/>\n    <path d=\"M70 61 L72 92\"/>\n    <path d=\"M70 66 L56 78\"/>\n    <path d=\"M70 66 L84 78\"/>\n    <path d=\"M72 92 L56 102 L52 132\"/>\n    <path d=\"M72 92 L88 102 L92 132\"/>\n  </g>\n</svg>"
   },
@@ -481,25 +482,28 @@
       "light band",
       "floor"
     ],
-    "description": "A band looped behind the knees to an anchor lets you sit back into a deep knee isometric with an upright torso — heavy quad/knee load, closed chain, patella stays seated.",
+    "description": "A band looped behind the knees to a FRONT anchor lets you sit back into a knee-extensor isometric with an upright torso — this is your dedicated QUAD / VMO / patellar-tendon loader (closed chain, patella stays seated). Flat-footed and heel-grounded on purpose — unlike your forefoot-driven wall sit and split squat — because staying flat aims the load at the quad instead of the glute.",
     "setup": [
-      "Loop the band behind both knees, anchored in front at knee height",
-      "Sit back against the band into a squat, torso staying upright",
-      "Shins stay fairly vertical; let the band take the backward pull",
-      "Hold, driving the knees gently out"
+      "Anchor a strong band in FRONT at knee height; loop it behind both knees, in the crease",
+      "Walk back until the band is taut; feet flat and about shoulder-width",
+      "Sit your hips straight back and down to about a 90° knee bend — torso UPRIGHT, shins vertical. The band pulls your knees forward toward the anchor; you RESIST by sitting back, and that forward pull is exactly what lets your torso stay tall",
+      "Weight stays FLAT through the whole foot, biased to the heel/mid-foot — heels glued down"
     ],
     "cues": [
-      "Upright torso — the band supports you sitting back",
-      "Knees track out over the feet",
-      "Big quad tension without the patella feeling loose",
+      "FOOT: flat, heels down, weight through the heel/mid-foot. This is the ONE squat hold you do NOT drive through the forefoot/big toe — staying flat and heel-rooted is what aims the load at the quad and VMO. Feeling the VMO work is CORRECT here, not a fault — it's the muscle this hold exists to load",
+      "The band pulls your knees FORWARD — resist it by sitting the hips back and keeping the shins vertical. Do NOT push your knees back into the band; that goes slack and dumps the load you're trying to hold",
+      "Knees track OUT over the feet — gently spread them toward the pinky-toe side so they don't drift in (arch-locked / glute-on is the real check, not the feeling)",
+      "Upright torso; big quad/VMO tension without the patella feeling loose or achy",
       "Depth: start shallow and earn depth over weeks — the hold trains the angle you sit at, so only go deeper as the knee stays quiet",
-      "Archuleta/Schroeder cluster: don't chase one marathon hold — do several holds with a brief break between (the sets), calm face and breath inside the tension. Build toward 5–6 holds; trembling = back off",
+      "HOW TO READ THE TIMER: each SET is ONE hold, and the timer is a CEILING, not a quota. This is a QUAD hold — the VMO loading up and burning IS the stimulus, so do NOT call it at the first burn. End the hold when the KNEE loses the position (drifts inward, the patella goes achy or loose, or the burn forces the torso to pitch or the knee to unstack) — even if time remains. Stop, rest ~20–30s, start the next hold. A clean 45s beats a compensated 60s; grinding past the position-break just rehearses the compensation",
+      "If you can't hold the time with quality, drop the DEPTH before you drop the standard — a shallower angle you can own quietly is the right hold; earn depth back over weeks",
+      "These are CLUSTER holds (Archuleta/Schroeder), never one marathon rep. Accumulate the sets as quality holds; progress by first adding a hold, then nudging each hold longer — not by gutting out a hold that's already broken down",
       "Next intensity step beyond duration: make it an overcoming effort — drive maximally into the band / an immovable resistance for short ~5s bouts, then return to the long yielding holds"
     ],
     "measurement": "time",
     "defaultPrescription": {
-      "sets": 3,
-      "durationSec": 60
+      "sets": 4,
+      "durationSec": 50
     },
     "phasePrescriptions": {
       "2": {
@@ -507,12 +511,12 @@
         "durationSec": 60
       },
       "3": {
-        "sets": 4,
-        "durationSec": 90
+        "sets": 5,
+        "durationSec": 60
       },
       "4": {
-        "sets": 5,
-        "durationSec": 120
+        "sets": 6,
+        "durationSec": 75
       }
     },
     "svg": "<svg viewBox=\"0 0 150 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <g transform=\"translate(75 75) scale(0.933) translate(-89 -76.5)\">\n    <line x1=\"16\" y1=\"132\" x2=\"134\" y2=\"132\" stroke-dasharray=\"2 5\" opacity=\"0.55\" data-ref=\"1\"/>\n    <circle cx=\"70\" cy=\"30\" r=\"9\" fill=\"currentColor\"/>\n    <path d=\"M70 39 L70 74\"/>\n    <path d=\"M70 48 L54 64\"/>\n    <path d=\"M70 48 L86 64\"/>\n    <path d=\"M70 74 L56 96 L56 132\"/>\n    <path d=\"M70 74 L86 96 L86 132\"/>\n    <line x1=\"56\" y1=\"96\" x2=\"124\" y2=\"96\" stroke-dasharray=\"5 3\"/>\n    <line x1=\"86\" y1=\"96\" x2=\"124\" y2=\"96\" stroke-dasharray=\"5 3\"/>\n    <line x1=\"124\" y1=\"84\" x2=\"124\" y2=\"108\" opacity=\"0.55\"/>\n  </g>\n</svg>"
@@ -1681,29 +1685,28 @@
   },
   {
     "id": "regen_glute_figure4",
-    "name": "Figure-4 glute opener",
+    "name": "Supine 90/90 rotator flow",
     "category": "regen",
     "chain": "na",
     "equipment": [
       "floor"
     ],
-    "description": "A brief seated or supine figure-4 to release the deep hip rotators after the session — kept short and gentle as a cool-down, not a mobility session in itself.",
+    "description": "A gentle moving cool-down for the deep hip rotators — roll the knees side to side (windshield wipers), easing into internal and external rotation on each pass, with an optional figure-4 draw-in at the end range. Active and flowing rather than a held stretch.",
     "setup": [
-      "Lie on your back, cross one ankle over the opposite knee (figure-4)",
-      "Reach through and gently draw the far thigh toward the chest",
-      "Feel the opening in the back of the crossed hip",
-      "Breathe and ease into it, then switch sides"
+      "Lie on your back, knees bent, feet wide",
+      "Let both knees drop slowly to one side, then roll through to the other — easy windshield wipers",
+      "On each side, settle a beat at the comfortable end range and let the hip soften open",
+      "Optional: cross one ankle over the far knee (figure-4) and gently draw the thigh in for a breath, then release and keep flowing"
     ],
     "cues": [
-      "Gentle — this is a cool-down, not a max stretch",
-      "Keep the crossed-leg foot flexed to protect the knee",
-      "Relax the head and shoulders down"
+      "Keep it moving and gentle — a flowing cool-down, not a max stretch",
+      "Let the breath time the rolls; exhale as the knees drop",
+      "Relax the head and shoulders down throughout"
     ],
-    "measurement": "time",
+    "measurement": "sets_reps_weight",
     "defaultPrescription": {
       "sets": 1,
-      "durationSec": 30,
-      "perSide": true
+      "reps": 8
     },
     "svg": "<svg viewBox=\"0 0 150 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <g transform=\"translate(75 75) scale(1.12) translate(-73.5 -83.5)\">\n    <line x1=\"16\" y1=\"132\" x2=\"134\" y2=\"132\" stroke-dasharray=\"2 5\" opacity=\"0.55\" data-ref=\"1\"/>\n    <circle cx=\"54\" cy=\"44\" r=\"9\" fill=\"currentColor\"/>\n    <path d=\"M54 53 L54 86\"/>\n    <path d=\"M54 86 L86 86\"/>\n    <path d=\"M86 86 L72 70 L60 76\"/>\n    <path d=\"M86 86 L102 102 L102 132\"/>\n    <path d=\"M54 60 L70 74\"/>\n  </g>\n</svg>"
   },
@@ -1989,12 +1992,14 @@
     "setup": [
       "Stand on a low box; step off (don’t jump off)",
       "Land on both feet and stick — freeze the landing",
+      "Catch the landing SHALLOW — just past the athletic knee bend; a quick, crisp stick, not a deep sink",
       "Start low; raise height only as landings stay silent"
     ],
     "cues": [
       "Stick and hold, knees stacked",
       "Silent landing",
-      "Absorb, don’t collapse"
+      "Absorb, don’t collapse",
+      "Catch it SHALLOW and crisp — do NOT chase depth. A stiff, quick absorption just past the athletic bend is the correct rep; sinking deep is the wrong one and is where the knee gets achy. Deep-range tolerance is built elsewhere (the iso holds), never on an impact landing"
     ],
     "measurement": "sets_reps_weight",
     "defaultPrescription": {
@@ -2092,28 +2097,28 @@
     "phasePrescriptions": null,
     "svg": "<svg viewBox=\"0 0 150 150\" xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\">\n  <g transform=\"translate(75 75) scale(1.077) translate(-79 -77.5)\">\n    <line x1=\"16\" y1=\"132\" x2=\"134\" y2=\"132\" stroke-dasharray=\"2 5\" opacity=\"0.55\" data-ref=\"1\"/>\n    <circle cx=\"56\" cy=\"32\" r=\"9\" fill=\"currentColor\"/>\n    <path d=\"M56 41 L56 74\"/>\n    <path d=\"M56 50 L70 40\"/>\n    <path d=\"M56 74 L40 96 L40 132\"/>\n    <path d=\"M56 74 L78 92 L104 132 L118 132\"/>\n  </g>\n</svg>",
     "id": "hip_flexor_active_hold",
-    "name": "Half-kneeling hip-extension hold",
+    "name": "Half-kneeling hip-flexor rock",
     "category": "hip",
     "chain": "na",
     "equipment": [
       "floor"
     ],
-    "description": "Half-kneeling, tuck the pelvis under and squeeze the down-side glute to actively open the front of the hip — an active hold that repositions the pelvis out of anterior tilt into a better-functioning neutral. Not a passive couch stretch.",
+    "description": "Half-kneeling, glute-driven rocking into hip extension — tuck the pelvis, squeeze the down-side glute, and rock the hip forward to open the front of the hip, then ease back, one rep at a time. Add an overhead reach on the same side to pull the whole front-line open. A moving drill that repositions the pelvis out of anterior tilt, not a passive couch stretch.",
     "setup": [
       "Half-kneel, back toes tucked or flat, front foot planted",
       "Ribs down; tuck the tailbone under (posterior pelvic tilt)",
-      "Squeeze the back glute to press the hip forward — feel the front of the hip open",
-      "Hold; keep it glute-driven, not a lean into the low back"
+      "Squeeze the back glute to drive the hip forward — feel the front of the hip open — then ease back to the start",
+      "Rock forward and back for reps; reach the same-side arm overhead on the forward rock to open the front line"
     ],
     "cues": [
-      "Glute does the work, not the lumbar spine",
-      "Ribs down, pelvis tucked — own the position",
-      "No arching to fake range"
+      "Glute drives each rock, not the lumbar spine",
+      "Ribs down, pelvis tucked — own the range, don't arch to fake it",
+      "Smooth, controlled reps — pause a beat at the deepest clean opening of each rock"
     ],
-    "measurement": "time",
+    "measurement": "sets_reps_weight",
     "defaultPrescription": {
       "sets": 1,
-      "durationSec": 30,
+      "reps": 8,
       "perSide": true
     }
   },
